@@ -1,0 +1,35 @@
+h1 {
+  text-decoration: Bold;
+  text-align: center;
+  color: orange;
+}
+blockquote {
+  color: orange;
+}
+
+p {
+  color: orange;
+}
+
+body {
+  background-image: url("./images.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* optional: makes image stay fixed */
+}
+nav ul {
+  display: flex;
+  gap: 20px; /* spacing between menu links */
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  align-items: center;
+  justify-content: flex-start; /* LEFT */
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: orange; /* or whatever color you prefer */
+  font-weight: 600;
+}
